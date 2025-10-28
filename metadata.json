@@ -1,0 +1,5 @@
+{
+  "name": "PDF to Video Explainer",
+  "description": "Upload a PDF, and this application will generate a video explaining its content. You can choose the language for the video's narration, such as English or Hindi.",
+  "requestFramePermissions": []
+}
